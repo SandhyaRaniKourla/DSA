@@ -1,0 +1,14 @@
+D:\source\DSA\String\RomanToInteger\RomanToInteger1\RomanToInteger1\bin\Debug\net10.0\RomanToInteger1.exe
+D:\source\DSA\String\RomanToInteger\RomanToInteger1\RomanToInteger1\bin\Debug\net10.0\RomanToInteger1.deps.json
+D:\source\DSA\String\RomanToInteger\RomanToInteger1\RomanToInteger1\bin\Debug\net10.0\RomanToInteger1.runtimeconfig.json
+D:\source\DSA\String\RomanToInteger\RomanToInteger1\RomanToInteger1\bin\Debug\net10.0\RomanToInteger1.dll
+D:\source\DSA\String\RomanToInteger\RomanToInteger1\RomanToInteger1\bin\Debug\net10.0\RomanToInteger1.pdb
+D:\source\DSA\String\RomanToInteger\RomanToInteger1\RomanToInteger1\obj\Debug\net10.0\RomanToInteger1.GeneratedMSBuildEditorConfig.editorconfig
+D:\source\DSA\String\RomanToInteger\RomanToInteger1\RomanToInteger1\obj\Debug\net10.0\RomanToInteger1.AssemblyInfoInputs.cache
+D:\source\DSA\String\RomanToInteger\RomanToInteger1\RomanToInteger1\obj\Debug\net10.0\RomanToInteger1.AssemblyInfo.cs
+D:\source\DSA\String\RomanToInteger\RomanToInteger1\RomanToInteger1\obj\Debug\net10.0\RomanToInteger1.csproj.CoreCompileInputs.cache
+D:\source\DSA\String\RomanToInteger\RomanToInteger1\RomanToInteger1\obj\Debug\net10.0\RomanToInteger1.dll
+D:\source\DSA\String\RomanToInteger\RomanToInteger1\RomanToInteger1\obj\Debug\net10.0\refint\RomanToInteger1.dll
+D:\source\DSA\String\RomanToInteger\RomanToInteger1\RomanToInteger1\obj\Debug\net10.0\RomanToInteger1.pdb
+D:\source\DSA\String\RomanToInteger\RomanToInteger1\RomanToInteger1\obj\Debug\net10.0\RomanToInteger1.genruntimeconfig.cache
+D:\source\DSA\String\RomanToInteger\RomanToInteger1\RomanToInteger1\obj\Debug\net10.0\ref\RomanToInteger1.dll
